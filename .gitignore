@@ -1,0 +1,19 @@
+# Outputs (regenerate by running the notebooks)
+results/
+figures/
+
+# Large data files
+*.nc
+*.zarr/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dask
+dask-worker-space/
+
+# OS
+.DS_Store
+Thumbs.db
