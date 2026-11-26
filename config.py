@@ -19,9 +19,6 @@ REPO_ROOT = Path(__file__).resolve().parent
 # Raw SST products (not included in the repository; see README for sources)
 DATA_ROOT = Path("/path/to/observational_data")
 
-# Small inputs that ship with / are added to the repository
-INPUT_DIR = REPO_ROOT / "data"
-
 # Everything the notebooks produce
 RESULTS_DIR = REPO_ROOT / "results"
 FIGURES_DIR = REPO_ROOT / "figures"
@@ -113,9 +110,8 @@ PRODUCT_INFO = {
 ERSST_FILE = DATA_ROOT / "ERSST" / "ersst.v6.mnmean.nc"
 OFFSET_FILE = RESULTS_DIR / "sst_offset_ERSSTv6.nc"
 
-# IPCC WGI reference regions (Iturbide et al., 2020); see data/README.md
-REGION_FILE = INPUT_DIR / "IPCC-WGI-reference-regions-v4.shp"
-
+# IPCC AR6 ocean reference regions (Iturbide et al., 2020), taken from
+# regionmask.defined_regions.ar6
 REGIONS = ["MED", "ARS", "BOB", "EIO", "SPO", "SIO",
            "SOO", "SAO", "EAO", "NAO", "EPO", "NPO"]
 

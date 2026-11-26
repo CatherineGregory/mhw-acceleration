@@ -21,7 +21,6 @@ increase departs from a linear trend, and make all figures of the paper.
 ├── 04_global_trends.ipynb
 ├── 05_regional_and_gridcell_trends.ipynb
 ├── 06_figures.ipynb
-├── data/                           small inputs (IPCC region shapefile, see data/README.md)
 ├── results/                        created by the notebooks (not tracked by git)
 └── figures/                        created by notebook 06 (not tracked by git)
 ```
@@ -68,7 +67,8 @@ All SST datasets are freely available:
 | ERSSTv6 | NOAA NCEI, <https://www.ncei.noaa.gov/products/extended-reconstructed-sst> |
 
 CRW and OSTIA were regridded to the 0.25° OISST resolution (bilinear, e.g. `cdo remapbil`)
-before running notebook 02. The IPCC WGI reference regions are described in `data/README.md`.
+before running notebook 02. The 12 ocean regions are the IPCC AR6 reference regions
+(Iturbide et al., 2020), which are included in the `regionmask` package.
 
 ## Method summary
 
